@@ -1,0 +1,8 @@
+{
+  "name": "ClinicalSync - Therapist Supervision & Case Review",
+  "description": "A comprehensive platform for clinical supervisors to review therapist performance, manage complex cases, provide feedback, and ensure the highest quality of care through data-driven metrics and audit trails.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
